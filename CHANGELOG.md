@@ -7,7 +7,6 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.3.1 to 2026.3.2
 
 ### Deprecated
 
@@ -16,6 +15,12 @@
 ### Fixed
 
 ### Security
+
+## [3.2.2] - 2026-12-19
+
+### Changed
+
+- Upgrading IntelliJ from 2026.3.1 to 2026.3.2
 
 ## [3.2.1] - 2026-12-07
 
@@ -510,7 +515,8 @@
 - Initial Revision. Laying the foundation. It doesn't do much useful right now; this is not a released version, but
   might be one day.
 
-[Unreleased]: https://github.com/ChrisCarini/loc-change-count-detector-jetbrains-plugin/compare/v3.2.1...HEAD
+[Unreleased]: https://github.com/ChrisCarini/loc-change-count-detector-jetbrains-plugin/compare/v3.2.2...HEAD
+[3.2.2]: https://github.com/ChrisCarini/loc-change-count-detector-jetbrains-plugin/compare/v3.2.1...v3.2.2
 [3.2.1]: https://github.com/ChrisCarini/loc-change-count-detector-jetbrains-plugin/compare/v3.2.0...v3.2.1
 [3.2.0]: https://github.com/ChrisCarini/loc-change-count-detector-jetbrains-plugin/compare/v3.1.5...v3.2.0
 [3.1.5]: https://github.com/ChrisCarini/loc-change-count-detector-jetbrains-plugin/compare/v3.1.4...v3.1.5
